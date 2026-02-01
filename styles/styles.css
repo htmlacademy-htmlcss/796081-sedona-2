@@ -1,0 +1,168 @@
+@font-face {
+  font-family: "PT Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url(../fonts/ptsans-400.woff2) format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url(../fonts/ptsans-700.woff2) format("woff2");
+  font-display: swap;
+}
+
+body {
+  font-family: "PT Sans", sans-serif;
+  font-size: 18px;
+  line-height: 21px;
+  color: #000;
+}
+
+.button {
+  background-color: #756157;
+  color:#fff;
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.advantages_slogan, .promo_slogan, .search_slogan {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.advantages_text, .promo_text, .search_text {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+  color: #333;
+}
+
+            /* index */
+
+/* header */
+
+.page_header {
+  background-color: #fff;
+  color:#000;
+}
+
+.navigation_link {
+  font-family: "PT Sans";
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: center;
+  color: #000;
+  background-color: #fff;
+}
+
+/* main */
+
+/* hero */
+
+.hero {
+  background-image: url("../images/hero-background-divider.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* advantages */
+
+.advantages {
+  text-align: center;
+}
+
+.advantages_item-title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.advantages_item-slogan {
+  color: #333;
+}
+
+.advantages_item:first-child, .advantages_item:last-child {
+  color: #fff;
+  background-color: #82B3D3;
+}
+
+.advantages_item:nth-child(3) {
+  background-color:rgba(131, 179, 211, 0.2);
+}
+
+.advantages_item-slogan-white {
+  color: #fff;
+}
+
+/* promo */
+
+.promo {
+  text-align: center;
+}
+
+.promo_item-title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.promo_item-slogan {
+  color: #333;
+  font-weight: 400;
+}
+
+/* search */
+
+.search {
+  text-align: center;
+}
+
+/* subscribe */
+
+.subscribe {
+  background-image: url("../images/subscribe.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  text-align: center;
+  color: #fff;
+}
+
+.subscribe_title {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.subscribe_slogan {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+  text-align: center;
+}
+
+.button_submit {
+  color: #fff;
+  background-color: #82B3D3;
+}
+
+/* footer */
+
+
