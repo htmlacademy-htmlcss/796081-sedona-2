@@ -5,6 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Страница каталога Седоны</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body class="page-inner">
@@ -38,7 +40,7 @@
         </li>
       </ul>
     </nav>
-    <a href="#" class="header_button-choose">Хочу сюда!</a>
+    <a href="#" class="button header_button-choose">Хочу сюда!</a>
   </header>
 
   <main class="main-inner">
@@ -166,7 +168,7 @@
           <p class="product-type">Гостиница</p>
           <span class="product-cost">От 4000 ₽</span>
           <a href="#" class="product_link">Подробнее</a>
-          <button class="button" type="submit">В избранное</button>
+          <button class="button_product" type="submit">В избранное</button>
           <p class="stars four-stars">
             <span class="visually-hidden">Отель 4 звезды</span>
           </p>
@@ -183,7 +185,7 @@
           <p class="product-type">Гостиница</p>
           <span class="product-cost">От 5000 ₽</span>
           <a href="#" class="product_link">Подробнее</a>
-          <button class="button button_favorite" type="submit">В избранном</button>
+          <button class="button_product button_favorite" type="submit">В избранном</button>
           <p class="stars four-stars">
             <span class="visually-hidden">Отель 4 звезды</span>
           </p>
@@ -200,7 +202,7 @@
           <p class="product-type">Гостиница</p>
           <span class="product-cost">От 2500 ₽</span>
           <a href="#" class="product_link">Подробнее</a>
-          <button class="button" type="submit">В избранное</button>
+          <button class="button_product" type="submit">В избранное</button>
           <p class="stars three-stars">
             <span class="visually-hidden">Отель 3 звезды</span>
           </p>
@@ -217,7 +219,7 @@
           <p class="product-type">Гостиница</p>
           <span class="product-cost">От 1500 ₽</span>
           <a href="#" class="product_link">Подробнее</a>
-          <button class="button" type="submit">В избранное</button>
+          <button class="button_product" type="submit">В избранное</button>
           <!--Как разметить звёздный рейтинг-->
           <p class="stars two-stars">
             <span class="visually-hidden">Отель 2 звезды</span>
@@ -250,15 +252,15 @@
       </div>
     </section>
 
-    <section class="subscribe subscribe_catalog-bg">
+    <section class="subscribe_catalog">
       <div class="subscribe_wrapper">
-        <h2 class="subscribe_title">Подпишитесь на рассылку</h2>
-        <p class="subscribe_slogan">Только полезная информация и никакого спама, честное бойскаутское!</p>
-        <form action="https://echo.htmlacademy.ru/" method="get" class="subscribe_form">
-          <p class="subscribe_form-date">
-            <label for="subscribe_email" class="visually-hidden">Ваш e-mail</label>
-            <input type="email" placeholder="Ваш e-mail" id="subscribe_email" class="email email-bg">
-            <button class="button" type="submit">Подписаться</button>
+        <h2 class="subscribe_catalog_title">Подпишитесь на рассылку</h2>
+        <p class="subscribe_catalog_slogan">Только полезная информация и никакого спама, честное бойскаутское!</p>
+        <form action="https://echo.htmlacademy.ru/" method="get" class="subscribe_catalog_form">
+          <p class="subscribe_catalog_form-date">
+            <label for="subscribe_catalog_email" class="visually-hidden">Ваш e-mail</label>
+            <input type="email" placeholder="Ваш e-mail" id="subscribe_email" class="catalog_email">
+            <button class="button_submit_catalog" type="submit">Подписаться</button>
           </p>
         </form>
       </div>

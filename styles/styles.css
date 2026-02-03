@@ -18,13 +18,14 @@ body {
   font-family: "PT Sans", sans-serif;
   font-size: 18px;
   line-height: 21px;
-  color: #000;
+  color: #000000;
 }
 
 .button {
   background-color: #756157;
-  color:#fff;
+  color:#ffffff;
   text-decoration: none;
+  border: none;
 }
 
 a {
@@ -46,7 +47,7 @@ ul {
   font-weight: 400;
   font-size: 22px;
   line-height: 26px;
-  color: #333;
+  color: #333333;
 }
 
             /* index */
@@ -54,8 +55,8 @@ ul {
 /* header */
 
 .page_header {
-  background-color: #fff;
-  color:#000;
+  background-color: #ffffff;
+  color:#000000;
 }
 
 .navigation_link {
@@ -64,8 +65,8 @@ ul {
   font-size: 20px;
   line-height: 24px;
   text-align: center;
-  color: #000;
-  background-color: #fff;
+  color: #000000;
+  background-color: #ffffff;
 }
 
 /* main */
@@ -92,11 +93,11 @@ ul {
 }
 
 .advantages_item-slogan {
-  color: #333;
+  color: #333333;
 }
 
 .advantages_item:first-child, .advantages_item:last-child {
-  color: #fff;
+  color: #ffffff;
   background-color: #82B3D3;
 }
 
@@ -105,7 +106,7 @@ ul {
 }
 
 .advantages_item-slogan-white {
-  color: #fff;
+  color: #ffffff;
 }
 
 /* promo */
@@ -123,7 +124,7 @@ ul {
 }
 
 .promo_item-slogan {
-  color: #333;
+  color: #333333;
   font-weight: 400;
 }
 
@@ -139,8 +140,7 @@ ul {
   background-image: url("../images/subscribe.png");
   background-repeat: no-repeat;
   background-size: 100% 100%;
-  text-align: center;
-  color: #fff;
+  color: #ffffff;
 }
 
 .subscribe_title {
@@ -159,10 +159,199 @@ ul {
 }
 
 .button_submit {
-  color: #fff;
+  color: #ffffff;
   background-color: #82B3D3;
+  border: none;
 }
 
+.email {
+  background-color: #f2f2f2;
+  border: none;
+}
 /* footer */
 
+.social_link-contact {
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 40px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+
+
+/* catalog */
+
+/* catalog_head */
+
+.catalog_head {
+  background-image: url("../images/catalog-bg.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  color: #ffffff;
+}
+
+.catalog_title {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 78px;
+}
+
+.catalog_nav-link {
+  font-size: 16px;
+  color: inherit;
+}
+
+.catalog_filter-title {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.catalog_filter-item {
+  line-height: 23px;
+}
+
+.filter-label {
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.min-value, .max-value {
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 24px;
+  color: #000000;
+}
+
+.button_submit, .button_reset {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+.button_reset {
+  background-color:#756157;
+}
+
+.button_product {
+  border: none;
+}
+/* main-search */
+
+.found {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+.price-control {
+  font-family: "PT Sans";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+  color: #333333;
+}
+
+.product_title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  color: #000000;
+}
+
+.product-type, .product-cost {
+  color: #333333;
+  font-weight: 400;
+}
+
+.product_link {
+  background-color: #756157;
+  color: #ffffff;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.button_product {
+  font-family: "PT Sans";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  background-color: #82B3D3;
+  color:#ffffff;
+  text-transform: uppercase;
+}
+
+.button_favorite {
+  background-color: #7DB54F;
+}
+
+.product_rating {
+  font-weight: 400;
+  line-height: 20px;
+  background-color: #F2F2F2;
+  color: #333333;
+  text-transform: uppercase;
+}
+
+.pagination_item {
+  background-color:#82B3D3;
+  text-transform: uppercase;
+}
+
+.pagination_item:first-child {
+  background-color: #f2f2f2;
+}
+
+.pagination_item:nth-child(5) {
+  background-color: #ffffff;
+}
+.pagination_link {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+.link-next {
+  color: #000000;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+}
+
+.current-link {
+  color: #000000;
+}
+
+/* subscribe_catalog */
+.subscribe_catalog_title {
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+.subscribe_catalog_slogan {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 26px;
+}
+
+.button_submit_catalog {
+  background-color: #82B3D3;
+  border: none;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 36px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.catalog_email {
+  background-color: #F2F2F2;
+  border: none;
+}
 
