@@ -2,7 +2,7 @@
   font-family: "PT Sans";
   font-style: normal;
   font-weight: 400;
-  src: url(../fonts/ptsans-400.woff2) format("woff2");
+  src: url("../fonts/ptsans-400.woff2") format("woff2");
   font-display: swap;
 }
 
@@ -10,7 +10,7 @@
   font-family: "PT Sans";
   font-style: normal;
   font-weight: 700;
-  src: url(../fonts/ptsans-700.woff2) format("woff2");
+  src: url("../fonts/ptsans-700.woff2") format("woff2");
   font-display: swap;
 }
 
@@ -18,7 +18,9 @@ body {
   font-family: "PT Sans", sans-serif;
   font-size: 18px;
   line-height: 21px;
-  color: #000000;
+  font-style: normal;
+  color: #333333;
+  background-color: #f2f2f2;
 }
 
 .button {
@@ -36,14 +38,19 @@ ul {
   list-style-type: none;
 }
 
-.advantages_slogan, .promo_slogan, .search_slogan {
+.advantages_slogan,
+.promo_slogan,
+.search_slogan {
+  color: #000000;
   font-size: 30px;
   line-height: 36px;
   font-weight: 700;
   text-transform: uppercase;
 }
 
-.advantages_text, .promo_text, .search_text {
+.advantages_text,
+.promo_text,
+.search_text {
   font-weight: 400;
   font-size: 22px;
   line-height: 26px;
@@ -60,7 +67,7 @@ ul {
 }
 
 .navigation_link {
-  font-family: "PT Sans";
+  font-family: "PT Sans", sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
@@ -77,37 +84,38 @@ ul {
   background-image: url("../images/hero-background-divider.png");
   background-repeat: no-repeat;
   background-size: 100% 100%;
+  background-color: #333333;
+  color: #000000;
 }
 
 /* advantages */
 
 .advantages {
   text-align: center;
+  background-color: #ffffff;
 }
 
 .advantages_item-title {
+  color: #000000;
   font-weight: 700;
   font-size: 24px;
   line-height: 28px;
   text-transform: uppercase;
 }
 
-.advantages_item-slogan {
-  color: #333333;
-}
-
-.advantages_item:first-child, .advantages_item:last-child {
+.advantages_item-new {
   color: #ffffff;
   background-color: #82B3D3;
 }
 
-.advantages_item:nth-child(3) {
+.advantages_item-new h3 {
+  color: #ffffff;
+}
+
+.advantages_item:nth-child(3n) {
   background-color:rgba(131, 179, 211, 0.2);
 }
 
-.advantages_item-slogan-white {
-  color: #ffffff;
-}
 
 /* promo */
 
@@ -115,7 +123,12 @@ ul {
   text-align: center;
 }
 
+.promo_item:nth-child(odd) {
+  background-color: #83b3d3;
+}
+
 .promo_item-title {
+  color: #000000;
   font-weight: 700;
   font-size: 24px;
   line-height: 28px;
@@ -134,12 +147,21 @@ ul {
   text-align: center;
 }
 
+.button_search {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
 /* subscribe */
+
 
 .subscribe {
   background-image: url("../images/subscribe.png");
   background-repeat: no-repeat;
   background-size: 100% 100%;
+  background-color: #756157;
   color: #ffffff;
 }
 
@@ -159,6 +181,11 @@ ul {
 }
 
 .button_submit {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 36px;
+  text-transform: uppercase;
   color: #ffffff;
   background-color: #82B3D3;
   border: none;
@@ -217,38 +244,50 @@ ul {
   line-height: 23px;
 }
 
-.min-value, .max-value {
+.min-value,
+.max-value {
   font-weight: 700;
   font-size: 21px;
   line-height: 24px;
   color: #000000;
 }
 
-.button_submit, .button_reset {
+.button_reset {
   color: #ffffff;
   font-size: 16px;
   line-height: 20px;
   text-transform: uppercase;
-}
-
-.button_reset {
   background-color:#756157;
+  border: none;
 }
 
 .button_product {
   border: none;
 }
+
+.button_filter_submit {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #83b3d3;
+  border: none;
+}
 /* main-search */
 
-.found {
+.found-text,
+.found-count {
   font-weight: 700;
   font-size: 30px;
   line-height: 36px;
   text-transform: uppercase;
+  color: #000000;
 }
 
 .price-control {
-  font-family: "PT Sans";
+  font-family: "PT Sans", sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 21px;
@@ -262,7 +301,8 @@ ul {
   color: #000000;
 }
 
-.product-type, .product-cost {
+.product-type,
+.product-cost {
   color: #333333;
   font-weight: 400;
 }
@@ -275,7 +315,7 @@ ul {
 }
 
 .button_product {
-  font-family: "PT Sans";
+  font-family: "PT Sans", sans-serif;
   font-weight: 700;
   font-size: 16px;
   line-height: 20px;
@@ -291,7 +331,7 @@ ul {
 .product_rating {
   font-weight: 400;
   line-height: 20px;
-  background-color: #F2F2F2;
+  background-color: #f2f2f2;
   color: #333333;
   text-transform: uppercase;
 }
@@ -351,7 +391,7 @@ ul {
 }
 
 .catalog_email {
-  background-color: #F2F2F2;
+  background-color: #f2f2f2;
   border: none;
 }
 
