@@ -10,124 +10,128 @@
 </head>
 
 <body class="page_inner">
-  <header class="page_header">
-    <nav class="navigation">
-      <a href="index.html" class="navigation_logo">
-        <img src="images/logo.svg" width="140" height="70" class="page_header-logo" alt="Логотип города Седона">
-      </a>
-      <ul class="navigation_list">
-        <li class="navigation_item">
-          <a href="index.html" class="navigation_link">Главная</a>
-        </li>
-        <li class="navigation_item">
-          <a href="#" class="navigation_link">О Седоне</a>
-        </li>
-        <li class="navigation_item">
-          <a class="navigation_link navigation_link-current">Гостиницы</a>
-        </li>
-      </ul>
-      <ul class="navigation_user">
-        <li class="navigation_user_item">
-          <a href="#" class="navigation_user-link navigation_user-link-search">
-            <span class="visually-hidden">Поиск</span>
-          </a>
-        </li>
-        <li class="navigation_user_item">
-          <a href="#" class="navigation_user-link navigation_user-link-favorite">
-            <span class="visually-hidden">В избранном</span>
-            <span class="count-elected">12</span>
-          </a>
-        </li>
-        <li class="navigation_user_item">
-          <a href="#" class="button header_button-choose">Хочу сюда!</a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-
-  <main class="main_inner main_container">
-    <div class="page_container">
-      <section class="catalog_head">
-        <h1 class="catalog_title">Гостиницы Седоны</h1>
-        <ul class="catalog_nav">
-          <li class="catalog_nav-item">
-            <a href="index.html" class="catalog_nav-link-home">
-              <span class="visually-hidden">Домой</span>
-            </a>
+  <div class="page_wrapper">
+    <header class="page_header">
+      <nav class="navigation">
+        <a href="index.html" class="navigation_logo">
+          <img src="images/logo.svg" width="140" height="70" class="page_header-logo" alt="Логотип города Седона">
+        </a>
+        <ul class="navigation_list">
+          <li class="navigation_item">
+            <a href="index.html" class="navigation_link">Главная</a>
           </li>
-          <li class="catalog_nav-item">
-            <a href="#" class="catalog_nav-link">Гостиницы</a>
+          <li class="navigation_item">
+            <a href="#" class="navigation_link">О Седоне</a>
+          </li>
+          <li class="navigation_item">
+            <a class="navigation_link navigation_link-current">Гостиницы</a>
           </li>
         </ul>
+        <ul class="navigation_user">
+          <li class="navigation_user_item">
+            <a href="#" class="navigation_user-link navigation_user-link-search">
+              <span class="visually-hidden">Поиск</span>
+            </a>
+          </li>
+          <li class="navigation_user_item">
+            <a href="#" class="navigation_user-link navigation_user-link-favorite">
+              <span class="visually-hidden">В избранном</span>
+              <span class="count-elected">12</span>
+            </a>
+          </li>
+          <li class="navigation_user_item">
+            <a href="#" class="button header_button-choose">Хочу сюда!</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-        <form action="https://echo.htmlacademy.ru/" method="post" class="catalog_filter">
-          <fieldset class="catalog_filter-infrastructure">
-            <legend class="catalog_filter-title">Инфраструктура:</legend>
-            <ul class="catalog_filter-list">
-              <li class="catalog_filter-item">
-                <label class="catalog-checked">
-                  <input type="checkbox" class="filter-input" name="infrastructure" value="pool" checked>
-                  <span class="filter-label">Бассейн</span>
-                </label>
-              </li>
-              <li class="catalog_filter-item">
-                <label class="catalog-checked">
-                  <input type="checkbox" class="filter-input" name="infrastructure" value="parking" checked>
-                  <span class="filter-label">Парковка</span>
-                </label>
-              </li>
-              <li class="catalog_filter-item">
-                <label class="catalog-check">
-                  <input type="checkbox" class="filter-input" name="infrastructure" value="wifi">
-                  <span class="filter-label">Wi-Fi</span>
-                </label>
-              </li>
-            </ul>
-          </fieldset>
+    <main class="main_inner main_container">
+      <section class="catalog_head">
+        <div class="catalog_head_wrapper">
+          <h1 class="catalog_title">Гостиницы Седоны</h1>
+          <ul class="catalog_nav">
+            <li class="catalog_nav-item">
+              <a href="index.html" class="catalog_nav-link-home">
+                <span class="visually-hidden">Домой</span>
+              </a>
+            </li>
+            <li class="catalog_nav-item">
+              <a href="#" class="catalog_nav-link">Гостиницы</a>
+            </li>
+          </ul>
 
-          <fieldset class="catalog_filter-type">
-            <legend class="catalog_filter-title">Тип жилья:</legend>
-            <ul class="catalog_filter-list">
-              <li class="catalog_filter-item">
-                <label class="catalog-radios">
-                  <input type="radio" class="filter-input" name="radio-type" value="hotel" checked>
-                  <span class="filter-label">Гостиница</span>
-                </label>
-              </li>
-              <li class="catalog_filter-item">
-                <label class="catalog-radios">
-                  <input type="radio" class="filter-input" name="radio-type" value="motel">
-                  <span class="filter-label">Мотель</span>
-                </label>
-              </li>
-              <li class="catalog_filter-item">
-                <label class="catalog-radios">
-                  <input type="radio" class="filter-input" name="radio-type" value="apartments">
-                  <span class="filter-label">Апартаменты</span>
-                </label>
-              </li>
-            </ul>
-          </fieldset>
-          <fieldset class="catalog_filter-price">
-            <legend class="catalog_filter-title">Стоимость, <span>₽:</span></legend>
-            <div class="price-inputs">
-              <input type="text" value="0" class="min-value">
-              <input type="text" value="9000" class="max-value">
-              <span class="from">от</span>
-              <span class="before">до</span>
-            </div>
+          <div class="catalog_form_wrapper">
+            <form action="https://echo.htmlacademy.ru/" method="post" class="catalog_filter">
+              <fieldset class="catalog_filter-infrastructure">
+                <legend class="catalog_filter-title">Инфраструктура:</legend>
+                <ul class="catalog_filter-list">
+                  <li class="catalog_filter-item">
+                    <label class="catalog-checked">
+                      <input type="checkbox" class="filter-input" name="infrastructure" value="pool" checked>
+                      <span class="filter-label">Бассейн</span>
+                    </label>
+                  </li>
+                  <li class="catalog_filter-item">
+                    <label class="catalog-checked">
+                      <input type="checkbox" class="filter-input" name="infrastructure" value="parking" checked>
+                      <span class="filter-label">Парковка</span>
+                    </label>
+                  </li>
+                  <li class="catalog_filter-item">
+                    <label class="catalog-check">
+                      <input type="checkbox" class="filter-input" name="infrastructure" value="wifi">
+                      <span class="filter-label">Wi-Fi</span>
+                    </label>
+                  </li>
+                </ul>
+              </fieldset>
 
-            <!--Не понимаю как сделать полосу-->
-          </fieldset>
+              <fieldset class="catalog_filter-type">
+                <legend class="catalog_filter-title">Тип жилья:</legend>
+                <ul class="catalog_filter-list">
+                  <li class="catalog_filter-item">
+                    <label class="catalog-radios">
+                      <input type="radio" class="filter-input" name="radio-type" value="hotel" checked>
+                      <span class="filter-label">Гостиница</span>
+                    </label>
+                  </li>
+                  <li class="catalog_filter-item">
+                    <label class="catalog-radios">
+                      <input type="radio" class="filter-input" name="radio-type" value="motel">
+                      <span class="filter-label">Мотель</span>
+                    </label>
+                  </li>
+                  <li class="catalog_filter-item">
+                    <label class="catalog-radios">
+                      <input type="radio" class="filter-input" name="radio-type" value="apartments">
+                      <span class="filter-label">Апартаменты</span>
+                    </label>
+                  </li>
+                </ul>
+              </fieldset>
+              <fieldset class="catalog_filter-price">
+                <legend class="catalog_filter-title">Стоимость, <span>₽:</span></legend>
+                <div class="price-inputs">
+                  <input type="text" value="0" class="min-value">
+                  <input type="text" value="9000" class="max-value">
+                  <span class="from">от</span>
+                  <span class="before">до</span>
+                </div>
 
-          <div class="filter_buttons">
-            <button class="button_filter_submit" type="submit">Применить</button>
-            <button class="button_reset" type="reset">Сбросить</button>
+                <!--Не понимаю как сделать полосу-->
+              </fieldset>
+
+              <div class="filter_buttons">
+                <button class="button_filter_submit" type="submit">Применить</button>
+                <button class="button_reset" type="reset">Сбросить</button>
+              </div>
+            </form>
           </div>
-        </form>
+        </div>
       </section>
 
-      <section class="main-search">
+      <section class="main_search">
         <h2 class="visually-hidden">Поиск гостиниц</h2>
         <div class="found">
           <p class="found-text">Найдено гостиниц:</p>
@@ -233,34 +237,32 @@
           </li>
         </ul>
 
-        <div class="pagination_block">
-          <ul class="pagination_list">
-            <li class="pagination_item">
-              <a href="#" class="pagination_link current-link">1</a>
-            </li>
-            <li class="pagination_item">
-              <a href="#" class="pagination_link">2</a>
-            </li>
-            <li class="pagination_item">
-              <a href="#" class="pagination_link">3</a>
-            </li>
-            <li class="pagination_item">
-              <a href="#" class="pagination_link">4</a>
-            </li>
-            <li class="pagination_item">
-              <a href="#" class="pagination_link link-next">...</a>
-            </li>
-            <li class="pagination_item">
-              <a href="#" class="pagination_link">10</a>
-            </li>
-          </ul>
-        </div>
+        <ul class="pagination_list">
+          <li class="pagination_item">
+            <a href="#" class="pagination_link current-link">1</a>
+          </li>
+          <li class="pagination_item">
+            <a href="#" class="pagination_link">2</a>
+          </li>
+          <li class="pagination_item">
+            <a href="#" class="pagination_link">3</a>
+          </li>
+          <li class="pagination_item">
+            <a href="#" class="pagination_link">4</a>
+          </li>
+          <li class="pagination_item">
+            <a href="#" class="pagination_link link-next">...</a>
+          </li>
+          <li class="pagination_item">
+            <a href="#" class="pagination_link">10</a>
+          </li>
+        </ul>
       </section>
 
       <section class="subscribe_catalog">
         <div class="subscribe_wrapper">
-          <h2 class="subscribe_catalog_title">Подпишитесь на рассылку</h2>
-          <p class="subscribe_catalog_slogan">Только полезная информация и никакого спама, честное бойскаутское!</p>
+          <h2 class="subscribe_title subscribe_title_catalog">Подпишитесь на рассылку</h2>
+          <p class="subscribe_slogan">Только полезная информация и никакого спама, честное бойскаутское!</p>
           <form action="https://echo.htmlacademy.ru/" method="get" class="subscribe_catalog_form">
             <p class="subscribe_catalog_form-date">
               <label for="subscribe_catalog_email" class="visually-hidden">Ваш e-mail</label>
@@ -270,34 +272,36 @@
           </form>
         </div>
       </section>
-    </div>
-  </main>
+    </main>
 
-  <footer class="page-footer">
-    <ul class="social_list">
-      <li class="social_item">
-        <a href="#" class="social_link-vk">
-          <span class="visually-hidden">ВКонтакте</span>
-        </a>
-      </li>
-      <li class="social_item">
-        <a href="#" class="social_link-tg">
-          <span class="visually-hidden">Телеграм</span>
-        </a>
-      </li>
-      <li class="social_item">
-        <a href="#" class="social_link-youtube">
-          <span class="visually-hidden">Ютуб</span>
-        </a>
-      </li>
-    </ul>
+    <footer class="page_footer">
+      <div class="page_footer_container">
+        <ul class="social_list">
+          <li class="social_item">
+            <a href="#" class="social_link-vk">
+              <span class="visually-hidden">ВКонтакте</span>
+            </a>
+          </li>
+          <li class="social_item">
+            <a href="#" class="social_link-tg">
+              <span class="visually-hidden">Телеграм</span>
+            </a>
+          </li>
+          <li class="social_item">
+            <a href="#" class="social_link-youtube">
+              <span class="visually-hidden">Ютуб</span>
+            </a>
+          </li>
+        </ul>
 
-    <a href="tel:+78128121212" class="social_link-contact">+7 (812) 812-12-12</a>
+        <a href="tel:+78128121212" class="social_link-contact">+7 (812) 812-12-12</a>
 
-    <a href="https://htmlacademy.ru/intensive/htmlcss" class="social_logo">
-      <span class="visually-hidden">Логотип Академии</span>
-    </a>
-  </footer>
+        <a href="https://htmlacademy.ru/intensive/htmlcss" class="social_logo">
+          <span class="visually-hidden">Логотип Академии</span>
+        </a>
+      </div>
+    </footer>
+  </div>
 </body>
 
 </html>

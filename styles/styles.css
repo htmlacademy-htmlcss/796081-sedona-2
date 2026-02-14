@@ -54,10 +54,12 @@ ul {
 }
 
 img {
-  display: block;
-  height: 100%;
+  width: 100%;
 }
 
+fieldset {
+  border: none;
+}
 .advantages_slogan,
 .promo_slogan,
 .search_slogan {
@@ -90,19 +92,32 @@ img {
 
 .navigation {
   display: flex;
+  align-items: center;
   width: 1060px;
   margin: 0 auto;
 }
 
+.navigation_logo {
+  height: 64px;
+  width: 140px;
+  display: block;
+}
+
 .navigation_list {
+  display: flex;
   padding: 0;
   margin: 0;
   width: 400px;
 }
 
 .navigation_user {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-left: 0;
   max-width: 290px;
   margin-left: auto;
+  display: flex;
+  align-items: center;
 }
 
 .navigation_link {
@@ -324,6 +339,11 @@ img {
 
 /* catalog */
 
+.page_inner {
+  height: 100%;
+  background-color: #f2f2f2;
+  margin: 0;
+}
 /* catalog_head */
 
 .catalog_head {
@@ -333,10 +353,19 @@ img {
   color: #ffffff;
 }
 
+.catalog_head_wrapper {
+  width: 1060px;
+}
+
 .catalog_title {
   font-weight: 700;
   font-size: 60px;
   line-height: 78px;
+  margin: 0;
+}
+
+.catalog_nav {
+  display: flex;
 }
 
 .catalog_nav-link {
@@ -344,6 +373,9 @@ img {
   color: inherit;
 }
 
+.catalog_filter {
+  display: flex;
+}
 .catalog_filter-title {
   font-weight: 700;
   font-size: 20px;
@@ -392,6 +424,10 @@ img {
 }
 /* main-search */
 
+.main_search {
+  display: flex;
+}
+
 .found-text,
 .found-count {
   font-weight: 700;
@@ -409,6 +445,16 @@ img {
   color: #333333;
 }
 
+.product_list {
+  margin-left: 70px;
+  margin-right: 70px;
+  padding-left: 0;
+  /* display: grid; */
+}
+
+.product_item {
+  width: 340px;
+}
 .product_title {
   font-weight: 700;
   font-size: 24px;
@@ -451,7 +497,16 @@ img {
   text-transform: uppercase;
 }
 
+.pagination_list {
+  display: flex;
+  margin-left: 70px;
+  padding-left: 0;
+  width: 400px;
+}
+
 .pagination_item {
+  width: 60px;
+  height: 60px;
   background-color:#82B3D3;
   text-transform: uppercase;
 }
@@ -483,17 +538,6 @@ img {
 }
 
 /* subscribe_catalog */
-.subscribe_catalog_title {
-  font-size: 30px;
-  line-height: 36px;
-  text-transform: uppercase;
-}
-
-.subscribe_catalog_slogan {
-  font-weight: 400;
-  font-size: 22px;
-  line-height: 26px;
-}
 
 .button_submit_catalog {
   background-color: #82B3D3;
