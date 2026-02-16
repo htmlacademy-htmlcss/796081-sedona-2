@@ -121,6 +121,7 @@ fieldset {
 }
 
 .navigation_link {
+  display: block;
   font-family: "PT Sans", sans-serif;
   font-weight: 700;
   font-size: 20px;
@@ -129,6 +130,11 @@ fieldset {
   color: #000000;
   background-color: #ffffff;
 }
+
+.navigation_user-link {
+  display: block;
+}
+
 
 /* main */
 .main_container {
@@ -449,7 +455,8 @@ fieldset {
   margin-left: 70px;
   margin-right: 70px;
   padding-left: 0;
-  /* display: grid; */
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .product_item {
