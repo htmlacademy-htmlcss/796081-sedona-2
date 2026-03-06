@@ -1,7 +1,8 @@
 # Личный проект «Седона»
 
 * Студент: [Родион Егоров](https://up.htmlacademy.ru/htmlcss-individual/2/user/796081).
-* Наставник: `Неизвестно`.
+* Наставник: [Андрей Грачёв](https://htmlacademy.ru/profile/angra)
+* Сайт [Мой проект - Седона](https://rodione.github.io/796081-sedona-2/)
 
 ---
 
