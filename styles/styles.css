@@ -644,9 +644,8 @@
 
 
 .product_list {
-  margin-left: 70px;
-  margin-right: 70px;
-  margin-bottom: 40px;
+  margin: 0 70px;
+  padding-bottom: 40px;
   padding-left: 0;
   /* display: flex;
   flex-wrap: wrap; */
@@ -675,6 +674,7 @@
   flex-direction: column;
   max-width: 340px;
   padding: 20px;
+  border: 1px solid rgba(229, 229, 229, 1);
 }
 
 .product_title {
@@ -740,6 +740,7 @@
   width: 140px;
   border-radius: 4px;
   padding: 8px 22px;
+  margin: 0;
 }
 
 .pagination_list {
@@ -748,6 +749,7 @@
   margin-left: 70px;
   margin-bottom: 60px;
   padding-left: 0;
+  padding-top: 40px;
   width: 400px;
   gap: 8px;
   list-style-type: none;
